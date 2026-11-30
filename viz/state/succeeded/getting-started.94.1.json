@@ -1,0 +1,225 @@
+{
+  "appConfig" : {
+    "feedSel" : ".*",
+    "applicationName" : "getting-started",
+    "configuration" : [ "./config", "./envConfig/dev.conf" ],
+    "configurationValueOverwrite" : { },
+    "parallelism" : 2,
+    "statePath" : "viz/state",
+    "streaming" : false
+  },
+  "runId" : 94,
+  "attemptId" : 1,
+  "runStartTime" : "2026-11-30T16:20:32.008Z",
+  "attemptStartTime" : "2026-11-30T16:20:32.008Z",
+  "actionsState" : {
+    "join-departures-airports" : {
+      "executionId" : {
+        "type" : "SDLExecutionId",
+        "runId" : 94,
+        "attemptId" : 1
+      },
+      "state" : "SUCCEEDED",
+      "startTstmpPrepare" : "2026-11-30T16:20:39.794Z",
+      "endTstmpPrepare" : "2026-11-30T16:20:39.901Z",
+      "startTstmpInit" : "2026-11-30T16:20:41.283Z",
+      "endTstmpInit" : "2026-11-30T16:20:41.451Z",
+      "startTstmp" : "2026-11-30T16:20:52.079Z",
+      "endTstmp" : "2026-11-30T16:20:55.937Z",
+      "duration" : "PT3.857680227S",
+      "results" : [ {
+        "type" : "SparkSubFeed",
+        "dataObjectId" : "btl-departures-arrivals-airports",
+        "partitionValues" : [ ],
+        "isDAGStart" : false,
+        "isSkipped" : false,
+        "filters" : [ ],
+        "metrics" : {
+          "count" : 98,
+          "num_output_bytes" : 9223,
+          "num_tasks" : 2,
+          "count#mainInput" : 86400,
+          "num_files" : 2,
+          "records_written" : 98,
+          "count#int-departures" : 99,
+          "bytes_written" : 9223,
+          "rows_inserted" : 98,
+          "count#int-airports" : 86400
+        },
+        "executionModeResultOptions" : { }
+      } ],
+      "dataObjectsState" : [ ],
+      "inputIds" : [ "int-departures", "int-airports" ],
+      "outputIds" : [ "btl-departures-arrivals-airports" ]
+    },
+    "download-airports" : {
+      "executionId" : {
+        "type" : "SDLExecutionId",
+        "runId" : 94,
+        "attemptId" : 1
+      },
+      "state" : "SUCCEEDED",
+      "startTstmpPrepare" : "2026-11-30T16:20:33.538Z",
+      "endTstmpPrepare" : "2026-11-30T16:20:33.554Z",
+      "startTstmpInit" : "2026-11-30T16:20:39.975Z",
+      "endTstmpInit" : "2026-11-30T16:20:40.002Z",
+      "startTstmp" : "2026-11-30T16:20:41.551Z",
+      "endTstmp" : "2026-11-30T16:20:42.347Z",
+      "duration" : "PT0.795867248S",
+      "results" : [ {
+        "type" : "FileSubFeed",
+        "fileRefs" : [ {
+          "fullPath" : "stg-airports/result.csv",
+          "fileName" : "result.csv",
+          "partitionValues" : { }
+        } ],
+        "dataObjectId" : "stg-airports",
+        "partitionValues" : [ ],
+        "isDAGStart" : false,
+        "isSkipped" : false,
+        "fileRefMapping" : [ {
+          "src" : {
+            "fullPath" : "",
+            "fileName" : "result",
+            "partitionValues" : { }
+          },
+          "tgt" : {
+            "fullPath" : "stg-airports/result.csv",
+            "fileName" : "result.csv",
+            "partitionValues" : { }
+          }
+        } ],
+        "metrics" : {
+          "files_written" : 1
+        },
+        "executionModeResultOptions" : { }
+      } ],
+      "dataObjectsState" : [ ],
+      "inputIds" : [ "ext-airports" ],
+      "outputIds" : [ "stg-airports" ]
+    },
+    "download-deduplicate-departures" : {
+      "executionId" : {
+        "type" : "SDLExecutionId",
+        "runId" : 94,
+        "attemptId" : 1
+      },
+      "state" : "SUCCEEDED",
+      "startTstmpPrepare" : "2026-11-30T16:20:33.555Z",
+      "endTstmpPrepare" : "2026-11-30T16:20:39.744Z",
+      "startTstmpInit" : "2026-11-30T16:20:40.005Z",
+      "endTstmpInit" : "2026-11-30T16:20:41.165Z",
+      "startTstmp" : "2026-11-30T16:20:41.551Z",
+      "endTstmp" : "2026-11-30T16:20:51.997Z",
+      "duration" : "PT10.446352217S",
+      "results" : [ {
+        "type" : "SparkSubFeed",
+        "dataObjectId" : "int-departures",
+        "partitionValues" : [ ],
+        "isDAGStart" : false,
+        "isSkipped" : false,
+        "filters" : [ ],
+        "metrics" : {
+          "count" : 153,
+          "num_output_bytes" : 11164,
+          "num_tasks" : 1,
+          "rows_inserted" : 153,
+          "num_files" : 1,
+          "records_written" : 153,
+          "bytes_written" : 11164
+        },
+        "executionModeResultOptions" : { }
+      } ],
+      "dataObjectsState" : [ ],
+      "inputIds" : [ "ext-departures" ],
+      "outputIds" : [ "int-departures" ]
+    },
+    "historize-airports" : {
+      "executionId" : {
+        "type" : "SDLExecutionId",
+        "runId" : 94,
+        "attemptId" : 1
+      },
+      "state" : "SUCCEEDED",
+      "startTstmpPrepare" : "2026-11-30T16:20:39.745Z",
+      "endTstmpPrepare" : "2026-11-30T16:20:39.793Z",
+      "startTstmpInit" : "2026-11-30T16:20:41.169Z",
+      "endTstmpInit" : "2026-11-30T16:20:41.281Z",
+      "startTstmp" : "2026-11-30T16:20:42.360Z",
+      "endTstmp" : "2026-11-30T16:20:52.061Z",
+      "duration" : "PT9.700607764S",
+      "results" : [ {
+        "type" : "SparkSubFeed",
+        "dataObjectId" : "int-airports",
+        "partitionValues" : [ ],
+        "isDAGStart" : false,
+        "isSkipped" : false,
+        "filters" : [ ],
+        "metrics" : {
+          "num_output_bytes" : 3547998,
+          "num_tasks" : 2,
+          "count#mainInput" : 86400,
+          "rows_inserted" : 86400,
+          "num_files" : 2,
+          "records_written" : 86400,
+          "bytes_written" : 3547998,
+          "count" : 86400,
+          "count#stg-airports" : 86400
+        },
+        "executionModeResultOptions" : { }
+      } ],
+      "dataObjectsState" : [ ],
+      "inputIds" : [ "stg-airports", "int-airports" ],
+      "outputIds" : [ "int-airports" ]
+    },
+    "compute-distances" : {
+      "executionId" : {
+        "type" : "SDLExecutionId",
+        "runId" : 94,
+        "attemptId" : 1
+      },
+      "state" : "SUCCEEDED",
+      "startTstmpPrepare" : "2026-11-30T16:20:39.902Z",
+      "endTstmpPrepare" : "2026-11-30T16:20:39.968Z",
+      "startTstmpInit" : "2026-11-30T16:20:41.455Z",
+      "endTstmpInit" : "2026-11-30T16:20:41.544Z",
+      "startTstmp" : "2026-11-30T16:20:55.950Z",
+      "endTstmp" : "2026-11-30T16:20:57.899Z",
+      "duration" : "PT1.948668019S",
+      "results" : [ {
+        "type" : "SparkSubFeed",
+        "dataObjectId" : "btl-distances",
+        "partitionValues" : [ ],
+        "isDAGStart" : false,
+        "isSkipped" : false,
+        "filters" : [ ],
+        "metrics" : {
+          "count" : 98,
+          "num_output_bytes" : 10913,
+          "num_tasks" : 2,
+          "count#mainInput" : 98,
+          "rows_inserted" : 98,
+          "num_files" : 2,
+          "records_written" : 98,
+          "count#btl-departures-arrivals-airports" : 98,
+          "bytes_written" : 10913
+        },
+        "executionModeResultOptions" : { }
+      } ],
+      "dataObjectsState" : [ ],
+      "inputIds" : [ "btl-departures-arrivals-airports" ],
+      "outputIds" : [ "btl-distances" ]
+    }
+  },
+  "isFinal" : true,
+  "runStateFormatVersion" : 6,
+  "sdlbVersionInfo" : {
+    "version" : "3.0.0",
+    "user" : "runner",
+    "date" : "2026-10-22T11:46:13.421Z",
+    "revision" : "c8531e3939"
+  },
+  "appVersionInfo" : {
+    "version" : "3.0.0"
+  }
+}
