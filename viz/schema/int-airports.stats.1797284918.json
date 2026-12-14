@@ -1,0 +1,48 @@
+{
+  "numDataFilesCurrent" : 2,
+  "oldestSnapshotTs" : 1797284865,
+  "columns" : {
+    "name" : {
+      "nullCount" : 0,
+      "min" : "\"Aeródromo \"\"Puente de Genave\"\"\"",
+      "max" : "金鸭子国际机场"
+    },
+    "dl_ts_captured" : {
+      "nullCount" : 0,
+      "min" : "2026-12-14T21:47:30.345Z",
+      "max" : "2026-12-14T21:47:30.345Z"
+    },
+    "latitude_deg" : {
+      "nullCount" : 0,
+      "min" : "-0.00327",
+      "max" : "9.994933"
+    },
+    "longitude_deg" : {
+      "nullCount" : 0,
+      "min" : "-0.002198",
+      "max" : "99.95801"
+    },
+    "dl_ts_delimited" : {
+      "nullCount" : 0,
+      "min" : "9999-12-31T00:00:00.000Z",
+      "max" : "9999-12-31T00:00:00.000Z"
+    },
+    "dl_hash" : {
+      "nullCount" : 0,
+      "min" : -2147445524,
+      "max" : 2147419619
+    },
+    "ident" : {
+      "nullCount" : 0,
+      "min" : "00A",
+      "max" : "ZZ-0004"
+    }
+  },
+  "sizeInBytesCurrent" : 3553005,
+  "lastModifiedAt" : 1797284865,
+  "numRows" : 86529,
+  "lastCommitMsg" : "getting-started runId=96 attemptId=1",
+  "numFiles" : 4,
+  "sizeInBytes" : 3560251,
+  "createdAt" : 1797284861
+}

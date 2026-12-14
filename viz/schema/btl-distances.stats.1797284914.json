@@ -1,0 +1,61 @@
+{
+  "numDataFilesCurrent" : 2,
+  "oldestSnapshotTs" : 1797284874,
+  "columns" : {
+    "dep_latitude_deg" : {
+      "nullCount" : 0,
+      "min" : "46.912736",
+      "max" : "50.026706"
+    },
+    "dep_name" : {
+      "nullCount" : 0,
+      "min" : "Bern Airport",
+      "max" : "Frankfurt Main Airport"
+    },
+    "dep_longitude_deg" : {
+      "nullCount" : 0,
+      "min" : "7.498819",
+      "max" : "8.55835"
+    },
+    "could_be_done_by_rail" : {
+      "nullCount" : 0
+    },
+    "estdepartureairport" : {
+      "nullCount" : 0,
+      "min" : "EDDF",
+      "max" : "LSZB"
+    },
+    "estarrivalairport" : {
+      "nullCount" : 0,
+      "min" : "EBMB",
+      "max" : "Z19O"
+    },
+    "arr_latitude_deg" : {
+      "nullCount" : 0,
+      "min" : "25.273056",
+      "max" : "55.617900848389"
+    },
+    "arr_name" : {
+      "nullCount" : 0,
+      "min" : "Adolfo Suárez Madrid–Barajas Air",
+      "max" : "İstanbul Airport"
+    },
+    "arr_longitude_deg" : {
+      "nullCount" : 0,
+      "min" : "-0.185739",
+      "max" : "9.98823"
+    },
+    "distance" : {
+      "nullCount" : 0,
+      "min" : 0.0,
+      "max" : 4588.088807286664
+    }
+  },
+  "sizeInBytesCurrent" : 10249,
+  "lastModifiedAt" : 1797284874,
+  "numRows" : 81,
+  "lastCommitMsg" : "getting-started runId=96 attemptId=1",
+  "numFiles" : 4,
+  "sizeInBytes" : 18890,
+  "createdAt" : 1797284874
+}

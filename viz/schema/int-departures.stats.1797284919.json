@@ -1,0 +1,88 @@
+{
+  "numDataFilesCurrent" : 1,
+  "oldestSnapshotTs" : 1797284865,
+  "columns" : {
+    "lastSeen" : {
+      "nullCount" : 0,
+      "min" : 1797265360,
+      "max" : 1797284851
+    },
+    "callsign" : {
+      "nullCount" : 0,
+      "min" : "AAR542  ",
+      "max" : "VJT678  "
+    },
+    "estArrivalAirportVertDistance" : {
+      "nullCount" : 69,
+      "min" : 3,
+      "max" : 12069
+    },
+    "estArrivalAirport" : {
+      "nullCount" : 69,
+      "min" : "EBMB",
+      "max" : "Z19O"
+    },
+    "estArrivalAirportHorizDistance" : {
+      "nullCount" : 69,
+      "min" : 14,
+      "max" : 72786
+    },
+    "dl_ts_captured" : {
+      "nullCount" : 0,
+      "min" : "2026-12-14T21:47:30.345Z",
+      "max" : "2026-12-14T21:47:30.345Z"
+    },
+    "firstSeen" : {
+      "nullCount" : 0,
+      "min" : 1797262862,
+      "max" : 1797284776
+    },
+    "icao24" : {
+      "nullCount" : 0,
+      "min" : "02a181",
+      "max" : "e4818b"
+    },
+    "estDepartureAirport" : {
+      "nullCount" : 0,
+      "min" : "EDDF",
+      "max" : "LSZB"
+    },
+    "estDepartureAirportHorizDistance" : {
+      "nullCount" : 0,
+      "min" : 101,
+      "max" : 6700
+    },
+    "arrivalAirportCandidatesCount" : {
+      "nullCount" : 0,
+      "min" : 0,
+      "max" : 149
+    },
+    "dt" : {
+      "nullCount" : 0,
+      "min" : "20261214",
+      "max" : "20261214"
+    },
+    "estDepartureAirportVertDistance" : {
+      "nullCount" : 0,
+      "min" : 3,
+      "max" : 11463
+    },
+    "created_at" : {
+      "nullCount" : 0,
+      "min" : "2026-12-14T21:47:41.661Z",
+      "max" : "2026-12-14T21:47:41.661Z"
+    },
+    "departureAirportCandidatesCount" : {
+      "nullCount" : 0,
+      "min" : 1,
+      "max" : 151
+    }
+  },
+  "sizeInBytesCurrent" : 10607,
+  "lastModifiedAt" : 1797284865,
+  "numRows" : 150,
+  "lastCommitMsg" : "getting-started runId=96 attemptId=1",
+  "numFiles" : 3,
+  "sizeInBytes" : 19134,
+  "createdAt" : 1797284861
+}
